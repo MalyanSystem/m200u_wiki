@@ -6,6 +6,13 @@ sidebar_position: 5
 
 Download the latest software and documentation for your Malyan M200 Ultra 3D printer.
 
+## iPad printing
+
+[Set up EFUGY 3D Slicer and control Klipper from an iPad](./software/ipad.md)
+
+- [Read the English guide (PDF, 6 pages)](/file/M200U1_iPad_Klipper_EFUGY_User_Guide.pdf)
+- [Download the complete kit (ZIP)](/file/M200U1_iPad_Klipper_EFUGY_Guide_EN.zip) — includes the guide, G-code templates, a test cube and OrcaSlicer reference profiles.
+
 ## Slicer Software
 
 ### Included Software
