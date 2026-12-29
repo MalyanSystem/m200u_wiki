@@ -8,11 +8,11 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 # OrcaSlicer on Mac
 
-[Anleitung auf Deutsch](./mac-de.md)
-
 You can set up your M200 Ultra on a MacBook before connecting the printer. If the setup wizard does not list Malyan, import the profiles below.
 
 **<a href={useBaseUrl('/file/M200-Ultra-OrcaSlicer.zip')} download>Download M200 Ultra profiles (ZIP)</a>** · 0.4 mm nozzle · 0.20 mm layers · PLA and PETG
+
+[German translation](./mac-de.md)
 
 ## 1. Install OrcaSlicer for macOS
 
@@ -37,9 +37,9 @@ Open **Prepare**. In the left panel, choose these three settings. Look under **U
 - **Filament** — `Malyan Generic PLA` or `Malyan Generic PETG`, matching the spool you loaded
 - **Process** — `0.20mm Standard @Malyan M200 Ultra`
 
-![OrcaSlicer selection panel in German with the M200 Ultra 0.4 mm nozzle, Malyan Generic PLA and 0.20 mm Standard process selected](/img/M200-Ultra-Auswahl.png)
+![OrcaSlicer selection panel with the M200 Ultra 0.4 mm nozzle, Malyan Generic PLA and 0.20 mm Standard process selected](/img/M200-Ultra-Selection.png)
 
-The example shows PLA in the German interface. The profile names are the same in English.
+This example shows PLA. If you loaded PETG, choose **Malyan Generic PETG** under **Filament**.
 
 ## 4. Check the preview
 

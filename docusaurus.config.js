@@ -48,6 +48,13 @@ const config = {
       ({
         docs: {
           sidebarPath: './sidebars.js',
+          // Link German translations from their English guides only.
+          sidebarItemsGenerator({defaultSidebarItemsGenerator, ...args}) {
+            return defaultSidebarItemsGenerator({
+              ...args,
+              docs: args.docs.filter(doc => !doc.id.endsWith('-de')),
+            });
+          },
         },
         blog: false, // Disable blog for product wiki
         theme: {

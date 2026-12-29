@@ -1,6 +1,7 @@
 ---
-sidebar_position: 6
-sidebar_label: OrcaSlicer auf dem Mac
+displayed_sidebar: mySidebar
+pagination_prev: null
+pagination_next: null
 description: OrcaSlicer auf dem Mac installieren und die Profile für den Malyan M200 Ultra mit 0,4-mm-Düse, PLA und PETG importieren.
 ---
 

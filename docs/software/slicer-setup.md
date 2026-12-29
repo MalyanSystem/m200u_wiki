@@ -9,7 +9,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 Complete guide for installing and configuring slicing software for your Malyan M200 Ultra 3D printer.
 
 :::tip Mac (macOS)
-[Install OrcaSlicer and import the M200 Ultra profiles](./mac.md) · [Anleitung auf Deutsch](./mac-de.md)
+[Install OrcaSlicer and import the M200 Ultra profiles](./mac.md)
 
 The setup wizard below shows the Windows version supplied by Malyan.
 :::

@@ -11,7 +11,7 @@ Download the latest software and documentation for your Malyan M200 Ultra 3D pri
 ## Mac (macOS)
 
 - **<a href={useBaseUrl('/file/M200-Ultra-OrcaSlicer.zip')} download>Download M200 Ultra profiles (ZIP)</a>** for OrcaSlicer with the 0.4 mm nozzle, 0.20 mm Standard process, PLA and PETG.
-- [OrcaSlicer on Mac](./software/mac.md) · [OrcaSlicer auf dem Mac (Deutsch)](./software/mac-de.md)
+- [OrcaSlicer on Mac](./software/mac.md)
 - [Get OrcaSlicer for macOS](https://github.com/OrcaSlicer/OrcaSlicer/releases/latest) — choose the universal Mac disk image (.dmg).
 
 ## iPad printing

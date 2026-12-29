@@ -6,7 +6,7 @@ sidebar_position: 1
 
 Welcome to the official wiki for the **Malyan M200 Ultra** 3D printer. This comprehensive documentation site contains everything you need to know about your printer, including product information, user manuals, software downloads, usage guides, maintenance instructions, and troubleshooting tips.
 
-**Mac (macOS)** · [OrcaSlicer on Mac](./software/mac.md) · [OrcaSlicer auf dem Mac (Deutsch)](./software/mac-de.md)
+**Mac (macOS)** · [OrcaSlicer on Mac](./software/mac.md)
 
 ## CUSTOMER SERVICE
 The Malyan Customer Service department is dedicated to ensuring that your ordering, purchasing, and delivery experience is second to none. If you have any problem with your order, please give us an opportunity to make it right. You can contact a MALYAN Customer Service representative through：
