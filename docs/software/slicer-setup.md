@@ -2,9 +2,17 @@
 sidebar_position: 1
 ---
 
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
 # Software Installation and Setup
 
 Complete guide for installing and configuring slicing software for your Malyan M200 Ultra 3D printer.
+
+:::tip Mac (macOS)
+[Install OrcaSlicer and import the M200 Ultra profiles](./mac.md) · [Anleitung auf Deutsch](./mac-de.md)
+
+The setup wizard below shows the Windows version supplied by Malyan.
+:::
 
 ## Compatible Slicing Software
 
@@ -43,14 +51,14 @@ Click the **Continue** button to start the configuration process.
 ### Step 2: Region Selection
 
 Select your corresponding region and click **Continue**.
-<img id="soft1-image" src="/img/soft1.png" />
+<img id="soft1-image" src={useBaseUrl('/img/soft1.png')} />
 
 ### Step 3: Printer Selection
 
 1. Enter **"Malyan"** in the search bar
 2. Select **"Malyan M200-ULTRA"** 
 3. Click **Continue** to proceed
-<img id="soft2-image" src="/img/soft2.png" />
+<img id="soft2-image" src={useBaseUrl('/img/soft2.png')} />
 
 ### Step 4: Material Selection
 
@@ -60,17 +68,17 @@ Select your corresponding region and click **Continue**.
    
 2. Select additional materials as needed
 3. Click **Finish** to complete the configuration
-<img id="soft3-image" src="/img/soft3.png" />
+<img id="soft3-image" src={useBaseUrl('/img/soft3.png')} />
 ### Step 5: Start Using Software
 
 After configuration is complete:
 - Click **New Project** to get started
 - You can now load 3D model files and begin slicing
-<img id="soft4-image" src="/img/soft4.png" />
+<img id="soft4-image" src={useBaseUrl('/img/soft4.png')} />
 ## Introduction to Menu Bar
 
 The slicing software interface includes the following menu options:
-<img id="soft5-image" src="/img/soft5.png" />
+<img id="soft5-image" src={useBaseUrl('/img/soft5.png')} />
 ### 1. Home
 - Return to the homepage/main screen
 - Access to recent projects and quick actions
@@ -111,7 +119,7 @@ The slicing software interface includes the following menu options:
 ## Introduction to Parameters Bar
 
 The parameters bar provides access to printer and material configuration:
-<img id="soft6-image" src="/img/soft6.png" />
+<img id="soft6-image" src={useBaseUrl('/img/soft6.png')} />
 ### 1. Create, Select, and Delete Printers
 - Add multiple printer profiles
 - Switch between different printers
